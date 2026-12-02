@@ -36,9 +36,9 @@
 
 *Turning "what could AI do for me" into "what I have already built."*
 
-I build **AI agents, desktop tools, and DSH plugins**, turning real needs and complicated workflows into tools I can use every day.
+Focused on **AI agent workbenches, Windows desktop hosts, and plugin ecosystems** — turning real daily needs and complex workflows into reliable local-first tools.
 
-Building the [DSH plugin ecosystem](https://github.com/Fish-under-sea/dsh-fish), [WinTunerPro](https://github.com/Fish-under-sea/WinTunerPro), and [MnemoTranscode](https://github.com/Fish-under-sea/MnemoTranscode).
+Currently focused on four core active projects: **[FISH-Dock](https://github.com/Fish-under-sea/FISH-Dock)** (Windows AI desktop host), **[Prismux](https://github.com/Fish-under-sea/Prismux)** (local-first Liquid Glass AI workbench & 24/7 secretary), **[FISH-DOCK-Plugins](https://github.com/Fish-under-sea/FISH-DOCK-Plugins)** (official plugin registry), and co-building **[dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)**.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contributions-still.png" />
@@ -91,44 +91,53 @@ Building the [DSH plugin ecosystem](https://github.com/Fish-under-sea/dsh-fish),
 <details>
 <summary><strong>All projects and their status</strong></summary>
 
-## ⭐ Featured projects
+## ⭐ Core Active Projects
 
-| Project | In one line | Language | Star |
-|---------|-------------|----------|:----:|
-| **[WinTunerPro](https://github.com/Fish-under-sea/WinTunerPro)** | A Windows desktop optimization tool for gaming companion providers and small studios, folding the whole "reinstall + optimize + beautify" workflow into one foolproof app | TypeScript · Electron | 4 |
-| **[KouriChat](https://github.com/Fish-under-sea/KouriChat)** | A reworked build of KouriChat that adds the new `wxautox4` dependency, making the WeChat AI companion easier to get running | Python | 5 |
-| **[MnemoTranscode](https://github.com/Fish-under-sea/MnemoTranscode)** | A "biological hard drive → digital hard drive" memory transcoder: extract chat history, structure it, feed it to a large model | Python · React · FastAPI | 2 |
-| **[Cursor-IDE-zh-hans](https://github.com/Fish-under-sea/Cursor-IDE-zh-hans)** | A fully adapted Simplified Chinese language pack for Cursor, built on Microsoft's `vscode-loc` community project | Python | 3 |
-| **[AgriSense](https://github.com/Fish-under-sea/AgriSense)** | A Raspberry Pi based AI smart greenhouse monitoring system: multi-sensor acquisition plus computer vision for full crop-cycle management | HTML · Python | 1 |
-| **[dsh-fish](https://github.com/Fish-under-sea/dsh-fish)** | A self-built DSH (DeepSeek Harness) plugin bundle — one package installs every plugin I use | JavaScript | 0 |
+| Project | In One Line | Stack |
+|---------|-------------|-------|
+| **[FISH-Dock](https://github.com/Fish-under-sea/FISH-Dock)** | Everything is a Plugin — Windows AI desktop host with Dynamic Island / taskbar, agent sessions & approvals, mail, plugin hub, and full backup | Rust · Tauri · Node.js |
+| **[Prismux](https://github.com/Fish-under-sea/Prismux)** | Local-first, zero-telemetry 8-zone Liquid Glass AI workbench & 24/7 secretary with single-file SQLite memory and Cordis dual-domain plugins | TypeScript · Electron · React 19 |
+| **[FISH-DOCK-Plugins](https://github.com/Fish-under-sea/FISH-DOCK-Plugins)** | Official plugin registry for FISH Dock (Feishu notifications, Clash/mihomo proxy, Magpie gateway) distributed as isolated `.fish-plugin` / npm packages | JavaScript · Node.js |
+| **[dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)** | Brings local Wallpaper Engine scenes into DSH with WebGL / MP4 playback and Liquid Glass UI customization (co-built; [`Fish-under-sea/dsh-wallpaper-engine`](https://github.com/Fish-under-sea/dsh-wallpaper-engine) is a test fork) | JavaScript · WebGL |
 
-## 📊 Project status overview
+## 📊 Repository Maintenance Tiers
 
-Status convention: **🟢 Active** means substantive commits within the last 2 months, **⏸️ Paused** means 2–6 months without a commit, and **🗄️ Completed / Archived** means coursework untouched for more than 6 months or a repository archived as read-only for the record. The "Last commit" column shows the date of the last **substantive change**, excluding documentation-only maintenance commits.
+Tier definitions: **🟢 Core Active** = flagship projects under continuous development; **🔵 Maintained** = actively kept up with upstream compatibility and key features; **🟡 On-Demand** = feature-complete, maintained for bug fixes and community PRs; **🟣 Coursework · Active** = ongoing semester coursework project; **🗄️ Archived** = read-only historical record (distinguishing general archives and 25IFIEC coursework archives).
 
-| Project | Status | Language | Last commit | Notes |
-|---------|:------:|----------|-------------|-------|
-| [dsh-fish](https://github.com/Fish-under-sea/dsh-fish) | 🟢 Active | JavaScript | 2026-10-10 | DSH plugin bundle — one package installs all seven self-built plugins; still adding plugins |
-| [dsh-agent-teams-fish](https://github.com/Fish-under-sea/dsh-agent-teams-fish) | 🟢 Active | JavaScript | 2026-10-08 | DSH multi-agent team collaboration plugin (a supplement to upstream `NanmiCoder/dsh-agent-teams`), shipping 15 vendors × 10 roles of character art and vendor badges in the package |
-| [dsh-better-reasoning-effort-fish](https://github.com/Fish-under-sea/dsh-better-reasoning-effort-fish) | 🟢 Active | TypeScript | 2026-10-07 | DSH plugin (fork of upstream `HaoyueQin/dsh-better-reasoning-effort`): edit third-party models' reasoning effort and input modality right on the official Models page |
-| [ego-link-ux-prototype](https://github.com/Fish-under-sea/ego-link-ux-prototype) | 🟢 Active | JavaScript | 2026-09-30 | AI interaction prototyping coursework, committed weekly |
-| [WinTunerPro](https://github.com/Fish-under-sea/WinTunerPro) | ⏸️ Paused | TypeScript | 2026-06-24 | Feature-complete at v0.2.2; next round waits on real user feedback |
-| [MnemoTranscode](https://github.com/Fish-under-sea/MnemoTranscode) | ⏸️ Paused | Python | 2026-05-21 | Skill-festival entry; iteration froze after the event |
-| [skill-festival-submissions](https://github.com/Fish-under-sea/skill-festival-submissions) | ⏸️ Paused | TypeScript | 2026-05-14 | Fork of an upstream submission repository, kept for the record |
-| [AgriSense](https://github.com/Fish-under-sea/AgriSense) | ⏸️ Paused | HTML | 2026-04-22 | Course project finished; resumes when hardware is available |
-| [Cursor-IDE-zh-hans](https://github.com/Fish-under-sea/Cursor-IDE-zh-hans) | ⏸️ Paused | Python | 2026-04-14 | Waiting on upstream `vscode-loc` translation updates |
-| [cursor-ai-monitor](https://github.com/Fish-under-sea/cursor-ai-monitor) | ⏸️ Paused | TypeScript | 2026-04-13 | VS Code extension prototype; the idea was validated and parked |
-| [live2d-widget](https://github.com/Fish-under-sea/live2d-widget) | ⏸️ Paused | JavaScript | 2026-04-13 | A copy of upstream `stevenjoezhang/live2d-widget`, kept for the record — refer to upstream |
-| [KouriChat](https://github.com/Fish-under-sea/KouriChat) | ⏸️ Paused | Python | 2026-03-25 | Stable since the rework; will follow a major `wxautox4` upstream release |
-| [25IFIEC](https://github.com/Fish-under-sea/25IFIEC) | 🗄️ Archived | — | 2026-04-30 | Class information repository (16 student projects); updated only when the roster changes — now archived for the record |
-| [Campus-Text-Sentiment-Classification-System](https://github.com/Fish-under-sea/Campus-Text-Sentiment-Classification-System) | 🗄️ Completed | Python | 2025-12-24 | Course final project (autumn 2025), course finished; repository archived |
-| [Movie-Review-Sentiment-Analysis-System](https://github.com/Fish-under-sea/Movie-Review-Sentiment-Analysis-System) | 🗄️ Completed | Python | 2025-12-24 | Course final project (autumn 2025), course finished; repository archived |
+| Project | Tier | Language | Notes |
+|---------|:----:|----------|-------|
+| [FISH-Dock](https://github.com/Fish-under-sea/FISH-Dock) | 🟢 Core Active | Rust | Windows AI desktop host — Everything is a Plugin |
+| [Prismux](https://github.com/Fish-under-sea/Prismux) | 🟢 Core Active | TypeScript | Local-first Liquid Glass AI workbench & 24/7 secretary |
+| [FISH-DOCK-Plugins](https://github.com/Fish-under-sea/FISH-DOCK-Plugins) | 🟢 Core Active | JavaScript | Official FISH Dock plugin registry (Feishu / Clash / Magpie) |
+| [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 🟢 Core Active | JavaScript | Wallpaper Engine & Liquid Glass UI for DSH (co-built) |
+| [magpie-purge](https://github.com/Fish-under-sea/magpie-purge) | 🔵 Maintained | JavaScript | Magpie page plugin & gateway hook for purge directory management and system-prompt rewriting |
+| [Antigravity-maomao](https://github.com/Fish-under-sea/Antigravity-maomao) | 🔵 Maintained | JavaScript | Native Antigravity plugin for Liquid Glass skin, 4K local MP4 live wallpapers, and desktop pet |
+| [dshpet-dshwe](https://github.com/Fish-under-sea/dshpet-dshwe) | 🔵 Maintained | TypeScript | Desktop pet plugin for DeepSeek Harness (DSHWE-integrated edition) |
+| [dsh-fish](https://github.com/Fish-under-sea/dsh-fish) | 🔵 Maintained | JavaScript | All-in-one pnpm workspace bundle of self-built & adapted DSH plugins |
+| [dsh-agent-teams-fish](https://github.com/Fish-under-sea/dsh-agent-teams-fish) | 🔵 Maintained | JavaScript | Multi-agent team collaboration plugin for DSH with bundled vendor/role artwork |
+| [opencode-meoo-auth](https://github.com/Fish-under-sea/opencode-meoo-auth) | 🟡 On-Demand | JavaScript | OpenCode & Magpie provider plugin for Meoo (PKCE auth, live catalog, points & daily check-in) |
+| [magpie-dragonapi](https://github.com/Fish-under-sea/magpie-dragonapi) | 🟡 On-Demand | JavaScript | DragonAPI provider plugin, model plaza, usage dashboard, and key management for Magpie |
+| [magpie-checkin-relay-probe](https://github.com/Fish-under-sea/magpie-checkin-relay-probe) | 🟡 On-Demand | JavaScript | Combined Magpie page plugin for multi-provider daily check-in and relay behavioral probing |
+| [deep-sea-creator-dashboard](https://github.com/Fish-under-sea/deep-sea-creator-dashboard) | 🟡 On-Demand | JavaScript | Obsidian plugin turning works, notes, and drafts into an interactive neural-network dashboard |
+| [ego-link-ux-prototype](https://github.com/Fish-under-sea/ego-link-ux-prototype) | 🟣 Coursework · Active | JavaScript | Ongoing semester coursework: ESP32-S3-EYE → server → Web interaction prototype |
+| [FISH-DOCK-Web](https://github.com/Fish-under-sea/FISH-DOCK-Web) | 🗄️ Archived | HTML | Static showcase site for FISH Dock (Next.js static export) |
+| [dsh-better-reasoning-effort-fish](https://github.com/Fish-under-sea/dsh-better-reasoning-effort-fish) | 🗄️ Archived | TypeScript | Forked DSH reasoning-effort & input-modality editor (scheduled for removal from `dsh-fish` & npm) |
+| [dsh-our-free-model-fish](https://github.com/Fish-under-sea/dsh-our-free-model-fish) | 🗄️ Archived | JavaScript | Forked DSH free-channel aggregator & local gateway plugin |
+| [KouriChat](https://github.com/Fish-under-sea/KouriChat) | 🗄️ Archived | Python | Reworked WeChat AI companion with `wxautox4` support |
+| [Cursor-IDE-zh-hans](https://github.com/Fish-under-sea/Cursor-IDE-zh-hans) | 🗄️ Archived | Python | Simplified Chinese language pack for Cursor IDE based on `vscode-loc` |
+| [cursor-ai-monitor](https://github.com/Fish-under-sea/cursor-ai-monitor) | 🗄️ Archived | TypeScript | VS Code extension prototype for real-time Cursor AI file-diff monitoring |
+| [live2d-widget](https://github.com/Fish-under-sea/live2d-widget) | 🗄️ Archived | JavaScript | Archival mirror of `stevenjoezhang/live2d-widget` |
+| [AgriSense](https://github.com/Fish-under-sea/AgriSense) | 🗄️ Archived · 25IFIEC | HTML | Raspberry Pi AI smart greenhouse monitoring system (sensors + CV) |
+| [WinTunerPro](https://github.com/Fish-under-sea/WinTunerPro) | 🗄️ Archived · 25IFIEC | TypeScript | Windows optimization & customization desktop utility for small studios |
+| [MnemoTranscode](https://github.com/Fish-under-sea/MnemoTranscode) | 🗄️ Archived · 25IFIEC | Python | Memory transcoding engine: chat-log extraction, structuring & memory graph |
+| [Movie-Review-Sentiment-Analysis-System](https://github.com/Fish-under-sea/Movie-Review-Sentiment-Analysis-System) | 🗄️ Archived · 25IFIEC | Python | BERT-based 3-class movie review sentiment analysis coursework |
+| [Campus-Text-Sentiment-Classification-System](https://github.com/Fish-under-sea/Campus-Text-Sentiment-Classification-System) | 🗄️ Archived · 25IFIEC | Python | BERT-based 3-class campus text sentiment classification coursework |
+| [skill-festival-submissions](https://github.com/Fish-under-sea/skill-festival-submissions) | 🗄️ Archived · 25IFIEC | TypeScript | Archival fork collecting 11 teams' skill-festival submissions |
+| [25IFIEC](https://github.com/Fish-under-sea/25IFIEC) | 🗄️ Archived · 25IFIEC | — | Class information & project roster archive (fork) |
 
-> Status changes with every commit; this table is maintained by hand and was last reviewed on 2026-10-10.
+> Maintained by hand; last reviewed: 2026-12-02.
 >
-> There is also [`dsh-agent-teams`](https://github.com/Fish-under-sea/dsh-agent-teams) — a fork of upstream [`NanmiCoder/dsh-agent-teams`](https://github.com/NanmiCoder/dsh-agent-teams) used only to open a Pull Request against upstream. It is not maintained on its own, so it is not listed above.
->
-> Every repository (including private ones not listed above) is visible in the [repository list](https://github.com/Fish-under-sea?tab=repositories).
+> Also maintains [`dsh-reasoning-effort`](https://github.com/Fish-under-sea/dsh-reasoning-effort) (an upstream PR fork) and private config repositories; see the full [repository list](https://github.com/Fish-under-sea?tab=repositories).
 
 </details>
 
